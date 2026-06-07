@@ -1,0 +1,28 @@
+{
+  "analysis_timestamp": "2026-05-11T09:49:12.836092",
+  "summary": {
+    "total_biases": 0,
+    "critical_biases": 0,
+    "high_biases": 0,
+    "medium_biases": 0,
+    "low_biases": 0,
+    "bias_counts": {
+      "ALGORITHMIC_BIAS": 0,
+      "DATA_BIAS": 0,
+      "SELECTION_BIAS": 0,
+      "TEMPORAL_BIAS": 0,
+      "MARKET_BIAS": 0,
+      "LEARNING_BIAS": 0,
+      "RISK_BIAS": 0,
+      "EVALUATION_BIAS": 0
+    },
+    "severity_counts": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+    }
+  },
+  "findings": [],
+  "recommendations": []
+}

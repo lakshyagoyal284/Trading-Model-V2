@@ -1,0 +1,66 @@
+2026-05-25 19:41:28,123 - new_model - INFO - Initializing NEW MODEL components...
+2026-05-25 19:41:28,123 - new_model - INFO - Deploying trading strategies...
+2026-05-25 19:41:28,123 - new_model_non-volatile - INFO - Non-Volatile: 25 active symbols
+2026-05-25 19:41:28,123 - new_model_volatile - INFO - Volatile: 35 active symbols
+2026-05-25 19:41:28,124 - new_model_combined-all - INFO - Combined-All: 40 active symbols
+2026-05-25 19:41:28,124 - new_model - INFO - ============================================================
+2026-05-25 19:41:28,124 - new_model - INFO - NEW MODEL - ALL STRATEGIES DEPLOYED
+2026-05-25 19:41:28,124 - new_model - INFO - Total Capital: INR 8,300,000.00
+2026-05-25 19:41:28,124 - new_model - INFO -   Non-Volatile: INR 2,490,000.00 (30%)
+2026-05-25 19:41:28,124 - new_model - INFO -   Volatile: INR 2,490,000.00 (30%)
+2026-05-25 19:41:28,124 - new_model - INFO -   Combined-All: INR 3,320,000.00 (40%)
+2026-05-25 19:41:28,124 - new_model - INFO - ============================================================
+2026-05-25 19:41:28,124 - new_model - INFO - [START] NEW MODEL - Starting continuous trading...
+2026-05-25 19:41:28,124 - new_model - INFO - 
+[CYCLE] Cycle #1
+2026-05-25 19:41:28,124 - new_model - INFO - ============================================================
+2026-05-25 19:41:28,124 - new_model - INFO - NEW MODEL - TRADING CYCLE START
+2026-05-25 19:41:28,124 - new_model - INFO - ============================================================
+2026-05-25 19:41:28,124 - new_model - INFO - [Non-Volatile] Running strategy...
+2026-05-25 19:41:28,124 - new_model_non-volatile - INFO - Starting Non-Volatile trading cycle...
+2026-05-25 19:41:28,931 - new_model_non-volatile - INFO - Non-Volatile BUY: 318 x NTPC @ INR 390.50 | Cost: INR 124,228.67
+2026-05-25 19:41:29,591 - new_model_non-volatile - INFO - Non-Volatile BUY: 614 x PTC @ INR 192.60 | Cost: INR 118,303.71
+2026-05-25 19:41:29,978 - new_model_non-volatile - INFO - Non-Volatile BUY: 51 x HINDUNILVR @ INR 2196.50 | Cost: INR 112,066.31
+2026-05-25 19:41:30,193 - new_model_non-volatile - INFO - Non-Volatile BUY: 75 x NESTLEIND @ INR 1419.60 | Cost: INR 106,512.59
+2026-05-25 19:41:30,514 - new_model_non-volatile - INFO - Non-Volatile BUY: 226 x DABUR @ INR 447.65 | Cost: INR 101,209.37
+2026-05-25 19:41:31,293 - new_model_non-volatile - INFO - Non-Volatile BUY: 14 x DIVISLAB @ INR 6756.50 | Cost: INR 94,628.84
+2026-05-25 19:41:31,582 - new_model_non-volatile - INFO - Non-Volatile BUY: 63 x AUROPHARMA @ INR 1454.60 | Cost: INR 91,676.45
+2026-05-25 19:41:31,898 - new_model_non-volatile - INFO - Non-Volatile BUY: 50 x OBEROIRLTY @ INR 1712.40 | Cost: INR 85,654.25
+2026-05-25 19:41:32,105 - new_model_non-volatile - INFO - Non-Volatile cycle: 8 signals, 8 trades
+2026-05-25 19:41:32,309 - new_model - INFO - [Non-Volatile] Complete: 8 total trades, P&L: INR +0.00
+2026-05-25 19:41:32,309 - new_model - INFO - [Volatile] Running strategy...
+2026-05-25 19:41:32,309 - new_model_volatile - INFO - Starting Volatile trading cycle...
+2026-05-25 19:41:32,904 - new_model_volatile - INFO - Volatile BUY: 86 x TECHM @ INR 1438.70 | Cost: INR 123,777.69
+2026-05-25 19:41:33,262 - new_model_volatile - INFO - Volatile BUY: 50 x GLENMARK @ INR 2330.10 | Cost: INR 116,551.61
+2026-05-25 19:41:33,386 - new_model_volatile - INFO - Volatile BUY: 24 x TORNTPHARM @ INR 4572.60 | Cost: INR 109,786.30
+2026-05-25 19:41:33,814 - new_model_volatile - INFO - Volatile BUY: 75 x ADANIGREEN @ INR 1411.10 | Cost: INR 105,874.83
+2026-05-25 19:41:33,866 - new_model_volatile - INFO - Volatile BUY: 245 x TATAPOWER @ INR 414.00 | Cost: INR 101,470.57
+2026-05-25 19:41:34,814 - new_model_volatile - INFO - Volatile BUY: 23 x LT @ INR 4034.50 | Cost: INR 92,830.62
+2026-05-25 19:41:34,929 - new_model_volatile - INFO - Volatile BUY: 219 x BHEL @ INR 419.45 | Cost: INR 91,896.30
+2026-05-25 19:41:35,324 - new_model_volatile - INFO - Volatile BUY: 63 x SCHNEIDER @ INR 1372.00 | Cost: INR 86,470.57
+2026-05-25 19:41:35,682 - new_model_volatile - WARNING - Max positions reached: 8/8
+2026-05-25 19:41:35,927 - new_model_volatile - WARNING - Max positions reached: 8/8
+2026-05-25 19:41:36,054 - new_model_volatile - WARNING - Max positions reached: 8/8
+2026-05-25 19:41:36,153 - new_model_volatile - WARNING - Max positions reached: 8/8
+2026-05-25 19:41:36,331 - new_model_volatile - INFO - Volatile cycle: 12 signals, 8 trades
+2026-05-25 19:41:36,510 - new_model - INFO - [Volatile] Complete: 8 total trades, P&L: INR +0.00
+2026-05-25 19:41:36,511 - new_model - INFO - [Combined-All] Running strategy...
+2026-05-25 19:41:36,511 - new_model_combined-all - INFO - Starting Combined-All trading cycle...
+2026-05-25 19:41:36,642 - new_model_combined-all - INFO - Combined-All BUY: 337 x KOTAKBANK @ INR 393.30 | Cost: INR 132,595.11
+2026-05-25 19:41:37,166 - new_model_combined-all - INFO - Combined-All BUY: 90 x ADANIGREEN @ INR 1411.10 | Cost: INR 127,049.80
+2026-05-25 19:41:37,738 - new_model_combined-all - INFO - Combined-All BUY: 93 x AXISBANK @ INR 1314.00 | Cost: INR 122,250.88
+2026-05-25 19:41:37,823 - new_model_combined-all - INFO - Combined-All BUY: 149 x HDFCBANK @ INR 787.10 | Cost: INR 117,324.81
+2026-05-25 19:41:37,899 - new_model_combined-all - INFO - Combined-All BUY: 116 x SBIN @ INR 972.00 | Cost: INR 112,797.10
+2026-05-25 19:41:38,041 - new_model_combined-all - INFO - Combined-All BUY: 23 x TORNTPHARM @ INR 4572.60 | Cost: INR 105,211.87
+2026-05-25 19:41:38,765 - new_model_combined-all - INFO - Combined-All BUY: 248 x BHEL @ INR 419.45 | Cost: INR 104,065.21
+2026-05-25 19:41:39,006 - new_model_combined-all - INFO - Combined-All BUY: 223 x DABUR @ INR 447.65 | Cost: INR 99,865.88
+2026-05-25 19:41:39,426 - new_model_combined-all - INFO - Combined-All BUY: 43 x HINDUNILVR @ INR 2196.50 | Cost: INR 94,487.28
+2026-05-25 19:41:39,672 - new_model_combined-all - INFO - Combined-All cycle: 9 signals, 9 trades
+2026-05-25 19:41:39,984 - new_model - INFO - [Combined-All] Complete: 9 total trades, P&L: INR +0.00
+2026-05-25 19:41:41,054 - new_model - INFO - ============================================================
+2026-05-25 19:41:41,054 - new_model - INFO - CYCLE COMPLETE
+2026-05-25 19:41:41,054 - new_model - INFO - Total Portfolio: INR 8,298,928.99
+2026-05-25 19:41:41,054 - new_model - INFO - Total P&L: INR +0.00
+2026-05-25 19:41:41,054 - new_model - INFO - Total Trades: 25
+2026-05-25 19:41:41,054 - new_model - INFO - ============================================================
+2026-05-25 19:41:43,063 - new_model - INFO - Next cycle in 2 minutes...

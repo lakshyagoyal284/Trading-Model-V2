@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-06-01T15:30:41.178020",
+  "session_start": "2026-06-01T15:26:11.900795",
+  "model_type": "NEW_MODEL_COMBINED",
+  "initial_capital": 8300000.0,
+  "combined_portfolio": {
+    "total_value": 8300000.0,
+    "total_cash": 8300000.0,
+    "total_positions_value": 0.0,
+    "total_pnl": 0.0,
+    "total_return": 0.0,
+    "total_trades": 0,
+    "total_positions": 0,
+    "total_closed_trades": 0,
+    "initial_capital": 8300000.0
+  },
+  "strategies": {
+    "Non-Volatile": {
+      "summary": {
+        "strategy": "Non-Volatile",
+        "total_value": 2490000.0,
+        "cash": 2490000.0,
+        "positions_value": 0.0,
+        "total_pnl": 0,
+        "total_return": 0.0,
+        "num_positions": 0,
+        "num_trades": 0,
+        "num_closed_trades": 0,
+        "win_rate": 0.0,
+        "daily_pnl": 0
+      },
+      "trades": [],
+      "positions_count": 0
+    },
+    "Volatile": {
+      "summary": {
+        "strategy": "Volatile",
+        "total_value": 2490000.0,
+        "cash": 2490000.0,
+        "positions_value": 0.0,
+        "total_pnl": 0,
+        "total_return": 0.0,
+        "num_positions": 0,
+        "num_trades": 0,
+        "num_closed_trades": 0,
+        "win_rate": 0.0,
+        "daily_pnl": 0
+      },
+      "trades": [],
+      "positions_count": 0
+    },
+    "Combined-All": {
+      "summary": {
+        "strategy": "Combined-All",
+        "total_value": 3320000.0,
+        "cash": 3320000.0,
+        "positions_value": 0.0,
+        "total_pnl": 0,
+        "total_return": 0.0,
+        "num_positions": 0,
+        "num_trades": 0,
+        "num_closed_trades": 0,
+        "win_rate": 0.0,
+        "daily_pnl": 0
+      },
+      "trades": [],
+      "positions_count": 0
+    }
+  }
+}
